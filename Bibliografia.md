@@ -10,7 +10,7 @@ Edition](https://www.oreilly.com/library/view/clr-via-c/9780735668737/), by
 Jeffrey Richter, Publisher: Microsoft Press, Release Date: November 2012, ISBN:
 9780735668737
 
-Instalar Visual Studio 2017 em **INGLÊS**
+Instalar Visual Studio 2019 em **INGLÊS**
 
 * [ISEL MSDNAA](https://eid.isel.pt/pInst/eISEL/LoginMSDNAA.php)
 * [Microsoft_Azure_Education](https://azureforeducation.microsoft.com/devtools)
