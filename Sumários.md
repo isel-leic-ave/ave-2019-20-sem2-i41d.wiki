@@ -16,13 +16,13 @@ _26-02-2020_
 ***
 * Introdução ao âmbito da disciplina de Ambientes Virtuais de Execução--**AVE**
 * AVE ~ VM (_virtual machine_)
-* **Foco** no AVE e não na linguagem C#
+* **Foco** no AVE e **não** na linguagem C#
 * Evolução histórica das plataformas .Net e Java
 * Exemplos de linguagens para a JVM (Java, kotlin, Scala) e linguagens para .NET
   (C#, F#, VB)
 * Essencial do C# semelhante à linguagem Java. E.g. `class A { static void foo()
   { }}`
 * Utilização do compilador de C# de linha de comando (`csc`)
-* 2 tipos de módulos em .NET: `.exe` (por omissão) e `.dll` (`csc /t:library`)
+* 2 tipos de componentes em .NET: `.exe` (por omissão) e `.dll` (`csc /t:library`)
 * Configuração do ambiente consola `VsDevCmd.bat`
 
