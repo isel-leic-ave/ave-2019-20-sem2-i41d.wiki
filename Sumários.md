@@ -1,5 +1,5 @@
 **Aulas**:
-* _09-09-2019_ - [Aula 01 - Apresentação](#aula-01)
+* _26-02-2020_ - [Aula 01 - Apresentação](#aula-01)
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
@@ -7,7 +7,7 @@ Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
 ---
 
 ## <a name="aula-01">Aula 01 - Apresentação</a>
-_09-09-2019_
+_26-02-2020_
 
 * Regras de Avaliação 
 * Bibliografia recomendada
