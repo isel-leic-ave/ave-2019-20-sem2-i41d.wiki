@@ -2,6 +2,8 @@
 * _26-02-2020_ - [Aula 01 - Apresentação](#aula-01)
 * _02-03-2020_ - [Aula 02 - Unmanaged versus Managed](#aula-02)
 * _02-03-2020_ - [Aula 03 - Class Loader, Jitter, Verifier e IL](#aula-03)
+* _04-03-2020_ - [Aula 04 - Programming with Metadata (Cap 4.2 Essential .Net)](#aula-04)
+
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
@@ -78,4 +80,22 @@ Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
 * `call`
 * Opções de compilação `csc`: `optimize+` e `debug-`
 * Optimizações compilador C# e Jitter;
+
+
+## <a name="aula-04">Aula 04 - Programming with Metadata (Cap 4.2 Essential .Net)</a>
+
+* Resolução do TPC;
+* Exercícios de IL;
+***
+* **Reflexão** -- `System.Reflection`
+* **Reflexão** como uma API _object oriented_ sobre a _metadata_
+* **Reflexão** como uma descrição das regras que caracterizam um sistema de tipos
+* API de Reflexão do .net (`System.Reflection` Namespace): `Type`, `FieldInfo`, `MethodInfo`, `ConstructorInfo`,  `PropertyInfo`, `EventInfo` e classe abstracta `MemberInfo` que é tipo base dos anteriores
+* Correspondência com os tipos do `java.lang.reflect`: `Class`, `Member`, `Method` e `Field`.
+***
+* Tipo `Type` como representante de um tipo -- Tipo `Class` representante de um tipo em Java.
+* Tipo `Assembly` como representante da informação de um componente em .Net;
+* `Assembly::LoadFrom(String path)` -- Carregamento programático de assemblies de um `path`
+* `Assembly.GetAssembly(Type t))` -- obtenção do representante de `Assembly` onde foi definido o tipo `t`.
+* `Assembly::GetTypes()` -- tipos constituintes de um Assembly;
 

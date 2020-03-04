@@ -24,3 +24,36 @@
 * Referência a algumas instruções IL usadas em `App.il`:
   * `bne.un.s` -- [bne_un_s](https://docs.microsoft.com/en-us/dotnet/api/system.reflection.emit.opcodes.bne_un_s)
   * `brtrue.s` -- [brtrue.s](https://docs.microsoft.com/en-us/dotnet/api/system.reflection.emit.opcodes.brtrue_s)
+
+## <a name="tpc-03">TPC 03 -- IL</a> ##
+
+Repetir os passos do TPC 02 para o programa il do ficheiro `App03.il` da pasta `aula04-Exercicios-IL`
+
+## <a name="tpc-04">TPC 04 -- Reflection</a> ##
+
+Completar o método `PrintParameters(MethodInfo m)` do programa `App01-inspect` por forma a que apresente
+o tipo dos parametros de cada método. Por exemplo, para o tipo `OAuth1Authenticator` deverá apresentar:
+```
+OAuth1Authenticator
+     get_Realm
+     set_Realm(String )
+     get_ParameterHandling
+     set_ParameterHandling(OAuthParameterHandling )
+     get_SignatureMethod
+     set_SignatureMethod(OAuthSignatureMethod )
+     get_SignatureTreatment
+     set_SignatureTreatment(OAuthSignatureTreatment )
+     ForRequestToken(String String )
+     ForRequestToken(String String String )
+     ForAccessToken(String String String String )
+     ForAccessToken(String String String String String )
+     ForAccessTokenRefresh(String String String String String )
+     ForAccessTokenRefresh(String String String String String String )
+     ForClientAuthentication(String String String String )
+     ForProtectedResource(String String String String )
+     Authenticate(IRestClient IRestRequest )
+     Equals(Object )
+     GetHashCode
+     GetType
+     ToString
+```
