@@ -87,6 +87,7 @@ Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
 * Resolução do TPC;
 * Exercícios de IL;
 ***
+* Sistemas de Tipos .Net -- CTS (Common Type System)
 * **Reflexão** -- `System.Reflection`
 * **Reflexão** como uma API _object oriented_ sobre a _metadata_
 * **Reflexão** como uma descrição das regras que caracterizam um sistema de tipos
