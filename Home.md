@@ -12,3 +12,5 @@
   * [isel-ave-2017-18-sem2-teste1.pdf](isel-ave-2017-18-sem2-teste1.pdf)
   * [isel-ave-2017-18-sem2-teste2.pdf](isel-ave-2017-18-sem2-teste2.pdf)
   * [isel-ave-2018-19-sem1-teste1.pdf](isel-ave-2018-19-sem1-teste1.pdf)
+  * [isel-ave-2019-20-sem1-teste1.pdf](isel-ave-2019-20-sem1-teste1.pdf)
+  * [isel-ave-2019-20-sem1-teste2.pdf](isel-ave-2019-20-sem1-teste2.pdf)
