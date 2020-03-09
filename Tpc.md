@@ -57,3 +57,8 @@ OAuth1Authenticator
      GetType
      ToString
 ```
+
+## <a name="tpc-05">TPC 05 -- Reflection</a> ##
+
+1. Terminar a implementação do método `CheckMethodsOf` validando a correcta execução de `App.cs`;
+2. Unificar os métodos `LogParameterlessMethods` e `LogFields` num único método com reutilização da mesma `cache`.
