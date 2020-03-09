@@ -100,3 +100,36 @@ Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
 * `Assembly.GetAssembly(Type t))` -- obtenção do representante de `Assembly` onde foi definido o tipo `t`.
 * `Assembly::GetTypes()` -- tipos constituintes de um Assembly;
 
+
+## <a name="aula-05">Aula 05 - Programming with Metadata (Cap 4.2 Essential .Net)</a>
+
+* Resolução do TPC e implementação de funções utilitárias de introspecção:
+  * `PrintMethods`
+  * `PrintParameters`
+  * `PrintInheritance`
+  * `PrintInterfaces`
+* `MethodInfo`: `GetParameters()` e `ParameterInfo`
+* `Type`: Propriedade `BaseType`
+* `Type`: Método `GetInterfaces()`
+***
+* Representante de tipo em Java – `Class`;
+* Método Java `getClass()` -- `GetType()` em .Net
+* Propriedade Java `.class` -- operador .net `typeof(...)`
+* `GetType()` para o mesmo tipo, retorna sempre a referência para o mesmo **representante** -- a mesma instância de `Type`.
+* A VM mantém apenas um representante (instância de `Type`) para cada tipo carregado.
+* `GetType()` vs `typeof` -- tempo de compilação vs tempo de execução.
+***
+* Implementação de um `Logger` para _print_ do estado de um objecto (valor dos campos de instância)
+* `FieldInfo::GetValue(object target)`
+* Chamada a métodos via reflexão através do `Invoke(object, object[])`
+
+
+## <a name="aula-06">Aula 06 - Programming with Metadata (Cap 4.2 Essential .Net)</a>
+
+* Suporte do `Logger` para _Arrays_
+* API de Reflexão para Arrays: `Type::IsArray` e `Type::GetElementType()`
+* Complatibilidade de Array com `IEnumerable`
+***
+* !!!! Alerta aos "custos" da API Reflexão
+* !!!! Minimizar a repetição de leitura de informação via Reflexão !!!!
+* Implementação do `Logger` com _estratégias_ de manutenção e obtenção do valor de um membro de um objecto -- `IGetter`.
