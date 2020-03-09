@@ -3,7 +3,8 @@
 * _02-03-2020_ - [Aula 02 - Unmanaged versus Managed](#aula-02)
 * _02-03-2020_ - [Aula 03 - Class Loader, Jitter, Verifier e IL](#aula-03)
 * _04-03-2020_ - [Aula 04 - Programming with Metadata (Cap 4.2 Essential .Net)](#aula-04)
-
+* _09-03-2020_ - [Aula 05 - Programming with Metadata (Cap 4.2 Essential .Net)](#aula-05)
+* _09-03-2020_ - [Aula 06 - Reflection Arrays](#aula-06)
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
@@ -124,7 +125,7 @@ Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
 * Chamada a métodos via reflexão através do `Invoke(object, object[])`
 
 
-## <a name="aula-06">Aula 06 - Programming with Metadata (Cap 4.2 Essential .Net)</a>
+## <a name="aula-06">Aula 06 - Reflection Arrays (Cap 4.2 Essential .Net)</a>
 
 * Suporte do `Logger` para _Arrays_
 * API de Reflexão para Arrays: `Type::IsArray` e `Type::GetElementType()`
