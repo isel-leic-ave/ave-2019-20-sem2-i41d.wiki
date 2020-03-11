@@ -5,7 +5,7 @@
 * _04-03-2020_ - [Aula 04 - Programming with Metadata (Cap 4.2 Essential .Net)](#aula-04)
 * _09-03-2020_ - [Aula 05 - Programming with Metadata (Cap 4.2 Essential .Net)](#aula-05)
 * _09-03-2020_ - [Aula 06 - Reflection Arrays](#aula-06)
-* _11-03-2020_ - [Aula 06 - Aula 07 - Special Methods (Cap 4.3 Essential .Net)](#aula-07)
+* _11-03-2020_ - [Aula 07 - Special Methods (Cap 4.3 Essential .Net)](#aula-07)
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
