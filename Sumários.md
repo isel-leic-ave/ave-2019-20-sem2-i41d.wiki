@@ -5,6 +5,7 @@
 * _04-03-2020_ - [Aula 04 - Programming with Metadata (Cap 4.2 Essential .Net)](#aula-04)
 * _09-03-2020_ - [Aula 05 - Programming with Metadata (Cap 4.2 Essential .Net)](#aula-05)
 * _09-03-2020_ - [Aula 06 - Reflection Arrays](#aula-06)
+* _11-03-2020_ - [Aula 06 - Aula 07 - Special Methods (Cap 4.3 Essential .Net)](#aula-07)
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
@@ -134,3 +135,21 @@ Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
 * !!!! Alerta aos "custos" da API Reflexão
 * !!!! Minimizar a repetição de leitura de informação via Reflexão !!!!
 * Implementação do `Logger` com _estratégias_ de manutenção e obtenção do valor de um membro de um objecto -- `IGetter`.
+
+
+## <a name="aula-07">Aula 07 - Special Methods (Cap 4.3 Essential .Net)</a>
+
+* Correcção do TPC.
+* Definição de **propriedades** -- resultado da compilação e metadata.
+* API de Reflexão sobre propriedades
+* _Auto-implemented Properties_
+***
+* **Custom attributes**
+* Papel dos _custom attributes_ como forma de expressão de intenções
+* Definição de novos atributos:
+    * Parâmetros de atributos com e sem nome
+    * Persistência dos *custom attributes* na metadata
+* `AttributeUsageAttribute` => restrição sobre o `target` e `AllowMultiple`
+* Comparação entre *custom attibutes* e anotações Java
+* Inspecção de _custom attributes_ em tempo de execução
+* `IsDefined()` e `GetCustomAttributes()`

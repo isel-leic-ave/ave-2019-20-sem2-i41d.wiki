@@ -62,3 +62,8 @@ OAuth1Authenticator
 
 1. Terminar a implementação do método `CheckMethodsOf` validando a correcta execução de `App.cs`;
 2. Unificar os métodos `LogParameterlessMethods` e `LogFields` num único método com reutilização da mesma `cache`.
+
+## <a name="tpc-06">TPC 06 -- Custom Attributes</a> ##
+
+Alterar a implementação de Logger para que apenas os membros anotados com `ToLog` sejam 
+incluidos na informação de _logging_
