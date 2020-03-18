@@ -6,6 +6,8 @@
 * _09-03-2020_ - [Aula 05 - Programming with Metadata (Cap 4.2 Essential .Net)](#aula-05)
 * _09-03-2020_ - [Aula 06 - Reflection Arrays](#aula-06)
 * _11-03-2020_ - [Aula 07 - Special Methods (Cap 4.3 Essential .Net)](#aula-07)
+* _18-03-2020_ - [Aula 08 - _Logger_ com _Custom Attributes_ (Cap 4.4 Essential .Net)](#aula-08)
+
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
@@ -153,3 +155,28 @@ Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
 * Comparação entre *custom attibutes* e anotações Java
 * Inspecção de _custom attributes_ em tempo de execução
 * `IsDefined()` e `GetCustomAttributes()`
+
+## <a name="aula-08">Aula 10 - _Logger_ com _Custom Attributes_ (Cap 4.4 Essential .Net)</a>
+
+* Resolução do TPC.
+* Lembrar: `MemberInfo` é tipo base de: `FieldInfo`, `MethodInfo`, `PropertyInfo`, etc...
+* _Custom attribute_ `ToLog` para anotar as propriedades que podem ser _logadas_
+* _Custom attribute_ `LogFormatter` para definir o comportamento 
+de formatação do valor da propriedade _logada_.
+* _Logger_ versões:
+  1. anterior `=>` API: `Logger` com `Log(object)`
+  2. actual   `=>` API: `Logger` com `Log(object)` + `ToLog`
+  3. futura   `=>` API: `Logger` com `Log(object)` + `ToLog` + `LogFormatter`
+* Desenho de `GetterFormatter` (padrão de desenho Decorator):
+```
+IGetter
+  ^
+  |-----------------------------------|
+  |                                   |
+GetterFormatter ----> Member ???? => IGetter
+               |
+               |----> LogFormatterAttribute (pode ser LogFormatterFirstName, ou LogFormatterTruncate, etc )
+```
+* O que faz o `Call()` do `GetterFormatter` ?
+    1. Faz `GetValue` ??? `Invoke` ??? Resposta: Não `=>` `Call()` ao `IGetter`.
+    2. Chama o `Format(valor da Propriedade | Campo | Method | .... )` do `LogFormatterAttribute`.
