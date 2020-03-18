@@ -67,3 +67,12 @@ OAuth1Authenticator
 
 Alterar a implementação de Logger para que apenas os membros anotados com `ToLog` sejam 
 incluidos na informação de _logging_
+
+## <a name="tpc-07">TPC 07 -- Custom Attributes no Logger</a> ##
+
+ Adicionar a `Student` uma propriedade `Birth` do tipo `Date` ou `DateTime`.
+ Observar que o `Logger` apresentará a data completa para essa propriedade.
+ Criar uma nova anotação para aplicar à propriedade `Birth` para apresentar
+ apenas o ano de nascimento.
+ NOTA: Esta funcionalidade só requer alterações em `App.cs` e NENHUMA alteração a `Logger`.
+
