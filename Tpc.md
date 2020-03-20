@@ -116,6 +116,9 @@ apresentado no exemplo seguinte: (Recorra a API de System.Reflection)
 
 ```csharp
 ...
-IEquality eqStudents = new Equality(typeof(Student), "Nr", "Name", "School");
-bool res = eqStudents.AreEqual(s1, s2); // res = true se s1 e s2 tiverem o mesmo Nr, Name e School
+IEquality eq1 = new Equality(typeof(Student), "Nr", "Name", "School");
+bool res1 = eq1.AreEqual(s1, s2); // res1 = true se s1 e s2 tiverem o mesmo Nr, Name e School
+IEquality eq2 = new Equality(typeof(Student), "Nr", "Nationality");
+bool res2 = eq2.AreEqual(s1, s2); // res2 = true se s1 e s2 tiverem o mesmo Nr e Nationality
+
 ```
