@@ -76,3 +76,46 @@ incluidos na informação de _logging_
  apenas o ano de nascimento.
  NOTA: Esta funcionalidade só requer alterações em `App.cs` e NENHUMA alteração a `Logger`.
 
+## <a name="tpc-08">TPC 08 -- Reflexão</a> ##
+
+ Os exemplos apresentados baseiam-se na utilização das classes `Student` e `School` definidas por:
+
+ <table>
+ <tr>
+ <td>
+
+```csharp
+class Student {
+  public int Nr { get; }
+  public string Name { get; }
+  public School School { get; }
+  public string Nationality { get; }
+}
+```
+
+</td>
+<td>
+
+```csharp
+class School {
+  public string Name { get; }
+  public string Location { get; }
+  public override bool Equals(object obj) { /* iguais se Name e Location iguais */ }
+  public override string ToString() { return Name + " (" + Location + ")"; }
+}
+```
+
+</td>
+</tr>
+</table>
+
+Dada a definição da interface `IEquality` (`interface IEqualityComparer {bool AreEqual(object x, object y);}`),
+implemente a classe `Equality` que implementa a interface `IEquality` e considera dois objectos iguais quando
+as propriedades com o nome passado ao construtor forem iguais entre os objectos, conforme 
+apresentado no exemplo seguinte: (Recorra a API de System.Reflection)
+
+```csharp
+...
+IEquality eqStudents = new Equality(typeof(Student), "Nr", "Name", "School");
+bool res = eqStudents.AreEqual(s1, s2); // res = true se s1 e s2 tiverem o mesmo Nr, Name e School
+```
