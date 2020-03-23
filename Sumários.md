@@ -8,7 +8,7 @@
 * _11-03-2020_ - [Aula 07 - Special Methods (Cap 4.3 Essential .Net)](#aula-07)
 * _18-03-2020_ - [Aula 08 - _Logger_ com _Custom Attributes_ (Cap 4.4 Essential .Net)](#aula-08)
 * _23-03-2020_ - [Aula 09 - Exercícios](#aula-09)
-* _23-03-2020_ - [Aula 10 - Exercícios](#aula-10)
+* _23-03-2020_ - [Aula 10 - Compatibilidade entre tipos (Cap 4.3 Essential .Net)](#aula-10)
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
@@ -213,3 +213,8 @@ IComparer cmp = new Comparator(typeof(Student)); // Usa como critérios: 1o nati
 int res1 = cmp.Compare(s1, s2); // res < 0 porque têm a mesma nationality e 12000 é menor que 14000
 int res2 = cmp.Compare(s2, s3); // res > 0 porque “pt” é maior que “en”
 ```
+## <a name="aula-10">Aula 10 - compatibilidade entre tipos (Cap 4.3 Essential .Net)</a>
+
+* Reflexão: verificação de compatibilidade entre tipos (Cap 4.3 Essential .Net):
+   * `IsSubclassOf` e `IsAssignableFrom`
+* [TPC09](https://github.com/isel-leic-ave/ave-2019-20-sem2-i41d/wiki/Tpc#tpc-09----reflex%C3%A3o)
