@@ -7,7 +7,8 @@
 * _09-03-2020_ - [Aula 06 - Reflection Arrays](#aula-06)
 * _11-03-2020_ - [Aula 07 - Special Methods (Cap 4.3 Essential .Net)](#aula-07)
 * _18-03-2020_ - [Aula 08 - _Logger_ com _Custom Attributes_ (Cap 4.4 Essential .Net)](#aula-08)
-
+* _23-03-2020_ - [Aula 09 - Exercícios](#aula-09)
+* _23-03-2020_ - [Aula 10 - Exercícios](#aula-10)
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
@@ -180,3 +181,35 @@ GetterFormatter ----> Member ???? => IGetter
 * O que faz o `Call()` do `GetterFormatter` ?
     1. Faz `GetValue` ??? `Invoke` ??? Resposta: Não `=>` `Call()` ao `IGetter`.
     2. Chama o `Format(valor da Propriedade | Campo | Method | .... )` do `LogFormatterAttribute`.
+
+## <a name="aula-09">Aula 09 - Exercícios</a>
+
+Nas perguntas que seguem podem ser apresentados exemplos com utilização da classe `Student`.
+
+```csharp
+class Student {
+  [Comparison(2)] int nr;             // int é IComparable
+  string name;                        // string é IComparable
+  [Comparison(1)] string nationality; // string é IComparable
+...
+}
+```
+
+Dada a definição da interface `IComparer` (`interface IComparer { int Compare(object x, object y); }`),
+implemente a classe `Comparator` que implementa `IComparer` e cujo método
+`Compare` compara dois objectos retornando um valor que indica quando um é menor,
+igual ou maior que o outro. (Recorra a API de System.Reflection).
+
+Use como critério de comparação os valores dos campos anotados com o custom attribute
+`ComparisonAttribute` e que sejam do tipo `IComparable`
+(`interface IComparable{int CompareTo(object obj)}`).
+Implemente também o custom attribute `ComparisonAttribute`.
+
+```csharp
+Student s1 = new Student(12000, "Ana", "pt");
+Student s2 = new Student(14000, "Ana", "pt");
+Student s3 = new Student(11000, "Ana", "en");
+IComparer cmp = new Comparator(typeof(Student)); // Usa como critérios: 1o nationality e 2o nr
+int res1 = cmp.Compare(s1, s2); // res < 0 porque têm a mesma nationality e 12000 é menor que 14000
+int res2 = cmp.Compare(s2, s3); // res > 0 porque “pt” é maior que “en”
+```

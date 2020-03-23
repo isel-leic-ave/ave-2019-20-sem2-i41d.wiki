@@ -109,7 +109,7 @@ class School {
 </tr>
 </table>
 
-Dada a definição da interface `IEquality` (`interface IEqualityComparer {bool AreEqual(object x, object y);}`),
+Dada a definição da interface `IEquality` (`interface IEquality {bool AreEqual(object x, object y);}`),
 implemente a classe `Equality` que implementa a interface `IEquality` e considera dois objectos iguais quando
 as propriedades com o nome passado ao construtor forem iguais entre os objectos, conforme 
 apresentado no exemplo seguinte: (Recorra a API de System.Reflection)
