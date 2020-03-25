@@ -218,3 +218,29 @@ int res2 = cmp.Compare(s2, s3); // res > 0 porque “pt” é maior que “en”
 * Reflexão: verificação de compatibilidade entre tipos (Cap 4.3 Essential .Net):
    * `IsSubclassOf` e `IsAssignableFrom`
 * [TPC09](https://github.com/isel-leic-ave/ave-2019-20-sem2-i41d/wiki/Tpc#tpc-09----reflex%C3%A3o)
+
+## <a name="aula-11">Aula 11 - Exercícios; Tipos em Runtime (Cap 4.1 Essential .Net)</a>
+
+* Análise das implementações dos alunos do TPC9:
+  1. Não faz sentido: `(IComparer)Activator.CreateInstance(typeof(FieldComparer))`
+     * Melhor: `new FieldCompararer(); // O programador é o autor do tipo que está a instanciar.`
+  2. Do lado do cliente (App.cs) dos tipos `AdressByStreet`, `AccountByBalance`, ou qualquer outro não faz sentido usar reflexão.
+  3. `if (x.GetType() != typeof(IComparable) || y.GetType() != typeof(IComparable))` -- **SEMPRE true !!!!!**
+* Verificar compatibilidade:
+  * Opção 1. `if(!typeof(IComparable)).IsAssignableFrom(x.GetType() || ...)`
+  * Opção 2. `if(!(x is IComparable) || ...) // <=> x instanceof Comparable`
+* Alternativa:
+```csharp
+IComparable cx = x as IComparable; // referencia x ou null em caso de incompatibilidade
+IComparable cy = y as IComparable; 
+if(cx == null || cy == null) ....
+return cx.compareTo(cy);
+```
+
+***
+* Detalhe do operador IL `castclass`:
+  * em caso de sucesso deixa a referência no topo do stack
+  * em caso de insucesso dá excepção.
+* operadores Csharp `as` -- retorna `null` em caso de insucesso.
+* operadores IL `isinst`
+* operadores Csharp `is`
