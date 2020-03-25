@@ -9,6 +9,7 @@
 * _18-03-2020_ - [Aula 08 - _Logger_ com _Custom Attributes_ (Cap 4.4 Essential .Net)](#aula-08)
 * _23-03-2020_ - [Aula 09 - Exercícios](#aula-09)
 * _23-03-2020_ - [Aula 10 - Compatibilidade entre tipos (Cap 4.3 Essential .Net)](#aula-10)
+* _25-03-2020_ - [Aula 11 - Exercícios; Tipos em Runtime (Cap 4.1 Essential .Net)](#aula-11)
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
