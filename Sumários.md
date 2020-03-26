@@ -158,7 +158,7 @@ Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
 * Inspecção de _custom attributes_ em tempo de execução
 * `IsDefined()` e `GetCustomAttributes()`
 
-## <a name="aula-08">Aula 10 - _Logger_ com _Custom Attributes_ (Cap 4.4 Essential .Net)</a>
+## <a name="aula-08">Aula 08 - _Logger_ com _Custom Attributes_ (Cap 4.4 Essential .Net)</a>
 
 * Resolução do TPC.
 * Lembrar: `MemberInfo` é tipo base de: `FieldInfo`, `MethodInfo`, `PropertyInfo`, etc...
