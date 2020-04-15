@@ -13,6 +13,7 @@
 * _30-03-2020_ - Aula 12 - Trabalho 1 
 * _01-04-2020_ - Aula 13 - Trabalho 1 
 * _01-04-2020_ - Aula 14 - Trabalho 1 
+* _15-04-2020_ - [Aula 15 - Meta-programming and `System.Reflection.Emit`](#aula-15)
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
@@ -248,3 +249,24 @@ return cx.compareTo(cy);
 * operadores Csharp `as` -- retorna `null` em caso de insucesso.
 * operadores IL `isinst`
 * operadores Csharp `is`
+
+## <a name="aula-15">Aula 15 - Aula 15 - Meta-programming and `System.Reflection.Emit`</a>
+
+* Modelo de objectos de `System.Reflection.Emit`
+   *  `AssemblyBuilder`, `ModuleBuilder`, `TypeBuilder`, `MethodBuidler` e
+      `ILGenerator`
+* Implementação de um exemplo de geração dinâmica de uma class conforme
+  [AssemblyBuilder](https://docs.microsoft.com/en-us/dotnet/api/system.reflection.emit.assemblybuilder?view=netframework-4.8)
+* Implementação de `LoggerDynamic` que elimina o uso de reflexão na leitura de
+  valores de campos.
+* [Slides da aula 15](isel-ave-2020-week-6-meta-programming.pdf)
+
+Abordagem: 
+
+1. Princípio do uso de Emit: “_Usar Reflexão para gerar IL_” e "**NÃO** _gerar
+   IL que faz Reflexão_”.
+2. Implementar uma classe em C\# hard-coded à imagem do código que se quer gerar
+   dinamicamente. Compilar e usar esse IL como base. E.g. `GetterFldStudentNr`,
+   `GetterFldStudentName`, ou outro.
+3. Usar ferramenta `PEVerify.exe` para validar a conformidade dos componentes
+   gerados.
