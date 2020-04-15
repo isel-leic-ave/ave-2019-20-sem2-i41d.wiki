@@ -162,3 +162,7 @@ int res1 = cmp.Compare(s1, s2); // res < 0 porque Rua Amarela é menor que Rua R
 int res2 = cmp.Compare(s2, s3); // res > 0 porque 9900 é maior que 100
 int res3 = cmp.Compare(s3, s4); // res = 0 porque os critérios de comparação de todas as propriedades dão 0 
 ```
+
+## <a name="tpc-10">TPC 10 -- meta-programação</a> ##
+
+Concluir a implememtação do `LoggerDynamic` da aula 15 seguindo a abordagem de meta-programação proposta. [Slides da aula 15](isel-ave-2020-week-6-meta-programming.pdf)
