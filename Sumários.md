@@ -14,6 +14,10 @@
 * _01-04-2020_ - Aula 13 - Trabalho 1 
 * _01-04-2020_ - Aula 14 - Trabalho 1 
 * _15-04-2020_ - [Aula 15 - Meta-programming and `System.Reflection.Emit`](#aula-15)
+* _01-04-2020_ - Aula 16 - Trabalho 2 
+* _01-04-2020_ - Aula 17 - Trabalho 2 
+* _22-04-2020_ - [Aula 18 - Tipos em _runtime_ (Cap 5 Instances .Net)](#aula-18)
+
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
@@ -270,3 +274,21 @@ Abordagem:
    `GetterFldStudentName`, ou outro.
 3. Usar ferramenta `PEVerify.exe` para validar a conformidade dos componentes
    gerados.
+
+## <a name="aula-18">Aula 18 - Tipos em _runtime_ (Cap 5 Instances .Net)</a>
+
+* Categorias de Tipos: tipos valor e tipos referência;
+* Valores vs Objectos;
+* _Layout_ dos objectos;
+* Cabeçalho: `sync#` e `htype` (_Type Handle_)
+* Estrutura com informação de tipo -- `COREINFO_CLASS_STRUCT`
+* Tipos valor estendem de `System.ValueType`
+* Tipos valor não podem ser derivados.
+***
+* **Tipos referência** são instanciados com o operador Csharp `new` => IL `newobj`
+* **Tipos Valor** **NÃO são instanciados**, mas apenas **inicializados**:
+   * Chamada ao construtor sem parâmetros de um tipo valor gera um `initobj` (inicializa os campos a 0/null)
+* Conversão entre Tipos Referencia e Valor -- **boxing** e **unboxing**.
+* Tipos **primitivos** podem ser Valor ou Referência e.g. `int`, `string`, etc.
+* !!! Em .Net: `int` `<=>` `System.Int32` -- não existe conversão
+* !!! Em Java: `int` `!=` `java.lang.Integer` -- conversão implica **boxing** ou **unboxing**.
