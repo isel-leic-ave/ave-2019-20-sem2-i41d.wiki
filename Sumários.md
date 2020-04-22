@@ -292,3 +292,4 @@ Abordagem:
 * Tipos **primitivos** podem ser Valor ou Referência e.g. `int`, `string`, etc.
 * !!! Em .Net: `int` `<=>` `System.Int32` -- não existe conversão
 * !!! Em Java: `int` `!=` `java.lang.Integer` -- conversão implica **boxing** ou **unboxing**.
+* [Slides da aula 18](isel-ave-2020-week-7-instances.pdf)
