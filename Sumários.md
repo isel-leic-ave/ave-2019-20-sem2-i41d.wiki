@@ -14,9 +14,11 @@
 * _01-04-2020_ - Aula 13 - Trabalho 1 
 * _01-04-2020_ - Aula 14 - Trabalho 1 
 * _15-04-2020_ - [Aula 15 - Meta-programming and `System.Reflection.Emit`](#aula-15)
-* _01-04-2020_ - Aula 16 - Trabalho 2 
-* _01-04-2020_ - Aula 17 - Trabalho 2 
+* _20-04-2020_ - Aula 16 - Trabalho 2 
+* _20-04-2020_ - Aula 17 - Trabalho 2 
 * _22-04-2020_ - [Aula 18 - Tipos em _runtime_ (Cap 5 Instances .Net)](#aula-18)
+* _27-04-2020_ - Aula 19 - Trabalho 2 
+* _27-04-2020_ - Aula 20 - Trabalho 2 
 
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
