@@ -19,7 +19,7 @@
 * _22-04-2020_ - [Aula 18 - Tipos em _runtime_ (Cap 5 Instances .Net)](#aula-18)
 * _27-04-2020_ - Aula 19 - Trabalho 2 
 * _27-04-2020_ - Aula 20 - Trabalho 2 
-
+* _29-04-2020_ - [Aula 21 - Tipos valor e benchmarking (Cap 5.1 a 5.5 Essential .Net)](#aula-21)
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
@@ -295,3 +295,24 @@ Abordagem:
 * !!! Em .Net: `int` `<=>` `System.Int32` -- não existe conversão
 * !!! Em Java: `int` `!=` `java.lang.Integer` -- conversão implica **boxing** ou **unboxing**.
 * [Slides da aula 18](isel-ave-2020-week-7-instances.pdf)
+
+## <a name="aula-21">Aula 21 - tipos valor e benchmarking (Cap 5.1 a 5.5 Essential .Net)</a>
+
+* **Tipos referência** são instanciados com o operador Csharp `new` => IL `newobj`
+* Detalhe da instrução `newobj` - responsabilidade na **instanciação**: 
+    1. alocação em memória do espaço necessário para alojar o objecto.
+    2. inicialização do _header_ e inicialização do restante espaço a zero
+    3. chamada ao construtor
+* **Tipos Valor** **NÃO são instanciados**, mas apenas **inicializados**:
+   * Chamada ao construtor sem parâmetros de um tipo valor gera um `initobj` (inicializa os campos a 0/null)
+* Instrução IL `ldloca`
+* Exemplificação de `ldloca` e `initobj`
+* Sendo Point uma _struct_ então a chamada a `new Point(8, 9)` NÃO gera `initobj`, mas apenas a chamada ao construtor.
+* Uma _struct_ não pode definir um construtor sem parametros, apenas **com** parâmetros.
+***
+* Implementação de um teste de desempenho.
+* Alguns considerações nos testes de desempenho: 
+   * evitar IO
+   * descartar execuções díspares por outros efeitos do AVE com o _Jitter_, ou GC
+   * executar várias iterações que permitam ao AVE fazer optimizações.
+* Detalhe do `NBEnch`
