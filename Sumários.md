@@ -20,6 +20,8 @@
 * _27-04-2020_ - Aula 19 - Trabalho 2 
 * _27-04-2020_ - Aula 20 - Trabalho 2 
 * _29-04-2020_ - [Aula 21 - Tipos valor e benchmarking (Cap 5.1 a 5.5 Essential .Net)](#aula-21)
+* _06-05-2020_ - [Aula 24 - Sequências](#aula-24)
+
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
@@ -316,3 +318,16 @@ Abordagem:
    * descartar execuções díspares por outros efeitos do AVE com o _Jitter_, ou GC
    * executar várias iterações que permitam ao AVE fazer optimizações.
 * Detalhe do `NBEnch`
+
+## <a name="aula-24">Aula 24 - Sequências</a>
+* Introdução ao conceito de **Sequência**, e.g. `[]`, `IList`, `IEnumerable`, ..
+* Implementação de funções utilitárias sobre sequências: _convert_ e _filter_ 
+***
+* **Exercício**: Dada um `IEnumerable` listar o primeiro nome de todos os alunos com número superior a 46040 e primeira letra `J`.
+* **Versão 1**: implementar as funções `ConvertToStudents`, `ConvertToName`, `FilterNameStartsWith` e `FilterWithNumberGreaterThan`.
+* **Versão 2**: eliminar a dependência do modelo de domínio criando um único conversor e uma única filtragem:
+    * `IEnumerable Convert(IEnumerable src, Function conv)`
+    * `IEnumerable Filter(IEnumerable src, Predicate p)`
+* Definição das interfaces `Function` e `Predicate`: 
+   * `interface Predicate { bool Invoke(object item); }`
+   * `interface Function { object Invoke(object item); }`
