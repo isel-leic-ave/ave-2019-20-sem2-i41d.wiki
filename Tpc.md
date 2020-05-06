@@ -166,3 +166,16 @@ int res3 = cmp.Compare(s3, s4); // res = 0 porque os critérios de comparação 
 ## <a name="tpc-10">TPC 10 -- meta-programação</a> ##
 
 Concluir a implememtação do `LoggerDynamic` da aula 15 seguindo a abordagem de meta-programação proposta. [Slides da aula 15](isel-ave-2020-week-6-meta-programming.pdf)
+
+## <a name="tpc-10">TPC 11 -- higher-order function</a> ##
+
+Implemente as seguintes operações intermédias utilitárias:
+
+* `static IEnumerable Distinct(IEnumerable src)` -  retorna uma nova sequência sem elementos repetidos de `src`.
+
+* `static IEnumerable Limit(IEnumerable src, int size)` -  retorna uma nova sequência que contém apenas os primeiros elementos até ao limite de `size` de `src`.
+
+Estas _operações intermédias_ ao contrário do `Filter` e `Convert` não recebem _comportamento_ por parâmetro.
+
+Teste estas operações em _pipelines_ sobre uma sequência de objectos `Student`. 
+
