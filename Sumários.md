@@ -21,6 +21,8 @@
 * _27-04-2020_ - Aula 20 - Trabalho 2 
 * _29-04-2020_ - [Aula 21 - Tipos valor e benchmarking (Cap 5.1 a 5.5 Essential .Net)](#aula-21)
 * _06-05-2020_ - [Aula 24 - Sequências](#aula-24)
+* _11-05-2020_ - [Aula 25 - Sequências e Expressões Lambda](#aula-25)
+* _11-05-2020_ - [Aula 26 - Sequências _Eager versus Lazy_](#aula-26)
 
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
@@ -331,3 +333,21 @@ Abordagem:
 * Definição das interfaces `Function` e `Predicate`: 
    * `interface Predicate { bool Invoke(object item); }`
    * `interface Function { object Invoke(object item); }`
+
+## <a name="aula-25">Aula 25 - Sequências e Expressões Lambda</a>
+
+* **Versão 3**: Usar **delegate** em vez de _interface_ para definição de `Function` e `Predicate`.
+***
+* Introdução às **Expressões Lambda** como representação de **métodos anónimos**:
+   * resulta na criação de um novo método com um nome atribuído pelo compilador (**método anónimo**)
+* A utilização de **expressões lambda** evidencia a **parametrização de comportamento** onde é visível a passagem explícita de **código por parâmetro**:
+   * `Filter(..., item => ((Student) item).nr > 42000 ))`
+* Expressão Lambda = **expressão** que representa uma **implementação concisa** de um **método anónimo**.
+* **Sintaxe** das Expressões Lambda
+
+## <a name="aula-26">Aula 26 - Sequências _Eager versus Lazy_</a>
+
+* Distinção entre processamento _Eager_ e _Lazy_
+* Detalhe de `IEnumerable` e `IEnumerator`
+* **Versão 4**: Implementação _Lazy_ para `Converter`, `Filter`, `Distinct`, `Limit`  e `Skip`
+* TPC: Implementar o `Concat`

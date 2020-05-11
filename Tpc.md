@@ -179,3 +179,7 @@ Estas _operações intermédias_ ao contrário do `Filter` e `Convert` não rece
 
 Teste estas operações em _pipelines_ sobre uma sequência de objectos `Student`. 
 
+## <a name="tpc-10">TPC 11 -- higher-order function lazy - Concat</a> ##
+
+Implementar a operação intermédia `Concat(IEnumerable src, IEnumerable other)` que retorna uma nova sequência **lazy**
+com os elementos de `src` seguidos dos elementos de `other`.
