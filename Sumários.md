@@ -23,6 +23,7 @@
 * _06-05-2020_ - [Aula 24 - Sequências](#aula-24)
 * _11-05-2020_ - [Aula 25 - Sequências e Expressões Lambda](#aula-25)
 * _11-05-2020_ - [Aula 26 - Sequências _Eager versus Lazy_](#aula-26)
+* _13-05-2020_ - [Aula 27 - Sequências _generators_ `yield` e Genéricos](#aula-27)
 
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
@@ -351,3 +352,16 @@ Abordagem:
 * Detalhe de `IEnumerable` e `IEnumerator`
 * **Versão 4**: Implementação _Lazy_ para `Converter`, `Filter`, `Distinct`, `Limit`  e `Skip`
 * TPC: Implementar o `Concat`
+
+## <a name="aula-27">Aula 27 - Sequências _generators_ `yield` e Genéricos</a>
+
+* Iteradores _lazy_ -- instrução `yield`
+* Conceito de [_Generator_](https://en.wikipedia.org/wiki/Generator_(computer_programming))
+***
+* Genéricos:
+   * Classes genéricas – classes com parâmetros de tipo
+   * Métodos genéricos – métodos com **parâmetros de tipo**.
+* Inferência dos **argumentos de tipo** a partir dos parâmetros actuais.
+* Definição dos métodos genéricos: `Convert<T, R>()` e `Filter<T>()`
+* _Delegates_ de `System`: `Func<T,R>` e `Predicate<T>`
+* Métodos utilitários de `System.Linq`
