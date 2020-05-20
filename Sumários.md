@@ -368,7 +368,7 @@ Abordagem:
 * _Delegates_ de `System`: `Func<T,R>` e `Predicate<T>`
 * Métodos utilitários de `System.Linq`
 
-## <a name="aula-27">Aula 30 - Delegates</a>
+## <a name="aula-30">Aula 30 - Delegates</a>
 
 * Análise do código resultante da compilação da **definição** e **utilização** de um _delegate_
 * Uma instância de um _delegate_ contém internamente um ponteiro para uma função.
