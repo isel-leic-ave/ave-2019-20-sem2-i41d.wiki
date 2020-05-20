@@ -24,7 +24,9 @@
 * _11-05-2020_ - [Aula 25 - Sequências e Expressões Lambda](#aula-25)
 * _11-05-2020_ - [Aula 26 - Sequências _Eager versus Lazy_](#aula-26)
 * _13-05-2020_ - [Aula 27 - Sequências _generators_ `yield` e Genéricos](#aula-27)
-
+* _18-05-2020_ - Aula 19 - Trabalho 2 
+* _18-05-2020_ - Aula 20 - Trabalho 2 
+* _20-05-2020_ - [Aula 30 - Delegates](#aula-30)
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
@@ -365,3 +367,19 @@ Abordagem:
 * Definição dos métodos genéricos: `Convert<T, R>()` e `Filter<T>()`
 * _Delegates_ de `System`: `Func<T,R>` e `Predicate<T>`
 * Métodos utilitários de `System.Linq`
+
+## <a name="aula-27">Aula 30 - Delegates</a>
+
+* Análise do código resultante da compilação da **definição** e **utilização** de um _delegate_
+* Uma instância de um _delegate_ contém internamente um ponteiro para uma função.
+* _Delegate_ como uma forma _type safe_ de usar um ponteiro para uma função.
+* O método encapsulado num _delegate_ pode ser chamado indirectamente através desse _delegate_. E.g. seja `Function f` então podemos fazer `f.Invoke(n)`. 
+* Em C\# escrever `f.Invoke(n)` é equivalente a `f(n)`
+* Campos `_methodPtr` e `_target` herdados da classe `Delegate`
+* Instrução IL `ldftn`
+* Construtor de um tipo _delegate_ recebe os dois parâmetros que inicializarão os campos anteriores:
+  * `new Function(App.Foo);` `<=>` `App.Foo`
+* Diferença de instanciar um tipo _delegate_ para um método estático ou de instância.
+***
+* `Logger` com `For<T, R>(string name, Func<T, R> getter)`
+* [Slides da aula 30](isel-ave-2020-week-11-delegates.pdf)
