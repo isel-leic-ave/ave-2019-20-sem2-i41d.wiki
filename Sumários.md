@@ -11,22 +11,20 @@
 * _23-03-2020_ - [Aula 10 - Compatibilidade entre tipos (Cap 4.3 Essential .Net)](#aula-10)
 * _25-03-2020_ - [Aula 11 - Exercícios; Tipos em Runtime (Cap 4.1 Essential .Net)](#aula-11)
 * _30-03-2020_ - Aula 12 - Trabalho 1 
-* _01-04-2020_ - Aula 13 - Trabalho 1 
-* _01-04-2020_ - Aula 14 - Trabalho 1 
+* _01-04-2020_ - Aula 13 e 14 - Trabalho 1 
 * _15-04-2020_ - [Aula 15 - Meta-programming and `System.Reflection.Emit`](#aula-15)
-* _20-04-2020_ - Aula 16 - Trabalho 2 
-* _20-04-2020_ - Aula 17 - Trabalho 2 
+* _20-04-2020_ - Aula 16 e 17 - Trabalho 2 
 * _22-04-2020_ - [Aula 18 - Tipos em _runtime_ (Cap 5 Instances .Net)](#aula-18)
-* _27-04-2020_ - Aula 19 - Trabalho 2 
-* _27-04-2020_ - Aula 20 - Trabalho 2 
+* _27-04-2020_ - Aula 19 e 20 - Trabalho 2 
 * _29-04-2020_ - [Aula 21 - Tipos valor e benchmarking (Cap 5.1 a 5.5 Essential .Net)](#aula-21)
 * _06-05-2020_ - [Aula 24 - Sequências](#aula-24)
 * _11-05-2020_ - [Aula 25 - Sequências e Expressões Lambda](#aula-25)
 * _11-05-2020_ - [Aula 26 - Sequências _Eager versus Lazy_](#aula-26)
 * _13-05-2020_ - [Aula 27 - Sequências _generators_ `yield` e Genéricos](#aula-27)
-* _18-05-2020_ - Aula 19 - Trabalho 2 
-* _18-05-2020_ - Aula 20 - Trabalho 2 
+* _18-05-2020_ - Aula 19 e 20 - Trabalho 2 
 * _20-05-2020_ - [Aula 30 - Delegates](#aula-30)
+* _25-05-2020_ - Aula 31 e 32 - Trabalho 3
+* _27-05-2020_ - [Aula 33 - Chamada a Métodos (Cap 6.1 e 6.2 do Essential .Net)](#aula-33)
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
@@ -383,3 +381,11 @@ Abordagem:
 ***
 * `Logger` com `For<T, R>(string name, Func<T, R> getter)`
 * [Slides da aula 30](isel-ave-2020-week-11-delegates.pdf)
+
+## <a name="aula-33">Aula 33 - Chamada a Métodos (Cap 6.1 e 6.2 do Essential .Net)</a>
+
+* Evidenciar o `this` como o 1º argumento passado a um método de instância
+* Detalhe do código _assembly_ gerado para **despacho estático** (endereço do método) e **despacho dinâmico** (baseado em **offset do método**)
+* Métodos de instância requerem uma referência para a instância chamada -- **target**;
+* Abordagem do compilador do C# na geração de `call` ou `callvirt` -- este último sempre usado para métodos de instância para verificar se o _target_ é diferente de `null`.
+* Demonstração da verificação feita por `callvirt`.
