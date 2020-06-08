@@ -27,6 +27,7 @@
 * _27-05-2020_ - [Aula 33 - Chamada a Métodos (Cap 6.1 e 6.2 do Essential .Net)](#aula-33)
 * _01-06-2020_ - Aula 34 e 35 - Trabalho 3
 * _03-06-2020_ - [Aula 36 - Exercícios: reflexão, interfaces e delegates](#aula-36)
+* _08-06-2020_ - Aula 37 e 38 - Avaliação intermédia Trabalho 3
 
 **Livro de Referência**: [Essential .NET, Volume 1: The Common Language
 Runtime](https://www.oreilly.com/library/view/essential-net-volume/0201734117/),
